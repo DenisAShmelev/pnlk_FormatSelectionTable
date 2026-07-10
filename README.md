@@ -1,26 +1,29 @@
 # pnlk_FormatSelectionTable
 Форматирование таблицы в Word
 
-1)
+1)<img width="974" height="1205" alt="изображение" src="https://github.com/user-attachments/assets/230570ba-26e8-435d-93f8-1237396c3b21" />
  
-2)
+2)<img width="974" height="162" alt="изображение" src="https://github.com/user-attachments/assets/ab680276-a1db-46ce-af25-a5ab2fae54ec" />
  
-3)
+3)<img width="974" height="380" alt="изображение" src="https://github.com/user-attachments/assets/b1e062bb-1f42-4b47-a50b-c6216cd21ad1" />
  
-4)
+4)<img width="974" height="534" alt="изображение" src="https://github.com/user-attachments/assets/713f9343-6e5c-4c4e-888d-f645d687f14d" />
  
-5)
+5)<img width="974" height="130" alt="изображение" src="https://github.com/user-attachments/assets/fa0fac4e-30d9-433a-ad1e-c6d18cb78342" />
  
-6)
+6)<img width="974" height="703" alt="изображение" src="https://github.com/user-attachments/assets/1f357715-06eb-4c24-99c7-883abfdf0f84" />
  
-7)
+7)<img width="974" height="703" alt="изображение" src="https://github.com/user-attachments/assets/a8830c5d-d03a-44f4-a043-1f01e58fd321" />
  
-8)
+8)<img width="974" height="152" alt="изображение" src="https://github.com/user-attachments/assets/bd2a0047-f50c-4092-aae9-e8a0f912d960" />
+
  
 
 
-В документе уже должен быть стиль «РПЗ_Таблица»
+# В документе уже должен быть стиль «РПЗ_Таблица»
 
+
+```
 Attribute VB_Name = "NewMacros"
 
 Sub pnlk_FormatSelectionTable()
@@ -157,10 +160,8 @@ ErrHandler:
            "Номер: " & Err.Number & vbCrLf & _
            "Описание: " & Err.Description, _
            vbCritical, "Ошибка выполнения макроса"
-
- 
-
     
 End Sub
+```
 
 
