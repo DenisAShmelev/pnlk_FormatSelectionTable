@@ -1,6 +1,10 @@
 # pnlk_FormatSelectionTable
 Форматирование таблицы в Word
 
+
+
+
+
 1)<img width="974" height="1205" alt="изображение" src="https://github.com/user-attachments/assets/230570ba-26e8-435d-93f8-1237396c3b21" />
  
 2)<img width="974" height="162" alt="изображение" src="https://github.com/user-attachments/assets/ab680276-a1db-46ce-af25-a5ab2fae54ec" />
